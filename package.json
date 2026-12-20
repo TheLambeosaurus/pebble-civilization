@@ -1,0 +1,26 @@
+{
+  "name": "pebble-civilization",
+  "author": "MakeAwesomeHappen",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "pebble": {
+    "displayName": "Civilization",
+    "uuid": "f8b26d95-0029-4708-b9ac-1147844467fb",
+    "sdkVersion": "3",
+    "manifestVersion": 1,
+    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "emery", "flint", "gabbro"],
+    "watchapp": {"watchface": true},
+    "capabilities": ["health"],
+    "resources": {
+      "media": [
+        {"type": "raw", "name": "CAMP", "file": "art/camp.rle"},
+        {"type": "raw", "name": "TEMPLE", "file": "art/temple.rle"},
+        {"type": "raw", "name": "CASTLE", "file": "art/castle.rle"},
+        {"type": "raw", "name": "FACTORY", "file": "art/factory.rle"},
+        {"type": "raw", "name": "CITY", "file": "art/city.rle"},
+        {"type": "raw", "name": "SPACE", "file": "art/space.rle"}
+      ]
+    }
+  }
+}

@@ -29,7 +29,7 @@ The watch reads today's steps from Pebble Health once a minute. With no availabl
 | Modern | 6,500 | 4:50 pm |
 | Space Age | 9,000 | 9:00 pm |
 
-Each segment below the age fills as you approach the next milestone. The clock follows the watch's 12/24-hour setting. The battery gauge sits beside the date. Animations run briefly each minute and pause in Quiet Time or below 20% charge. You can still play the wrist tour.
+Each segment below the age fills as you approach the next milestone. The clock always shows 12-hour time with AM or PM. The battery gauge sits beside the date. Animations run briefly each minute and pause in Quiet Time or below 20% charge. You can still play the wrist tour.
 
 ## Installation
 
@@ -54,4 +54,4 @@ The gallery uses emulator screenshots with step and hour overrides. For a previe
 
 | Round color | Rectangular monochrome |
 | --- | --- |
-| <img alt="Medieval village with 3371 steps" src="docs/screenshots/medieval.png" width="260"> | <img alt="Medieval village in black and white" src="docs/screenshots/mono.png" width="210"> |
+| <img alt="Stone Age on a round display" src="docs/screenshots/round.png" width="260"> | <img alt="Stone Age in black and white" src="docs/screenshots/mono.png" width="210"> |

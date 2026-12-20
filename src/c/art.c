@@ -290,10 +290,10 @@ static void clock_face(const struct tm *now, int battery) {
   box(114,top+7,13,6,SKY);
   box(115,top+8,(11*battery+99)/100,4,LABEL);
   int h = now->tm_hour, m = now->tm_min;
-  bool style24 = clock_is_24h_style();
-  if (!style24) h = (h+11)%12+1;
+  h = (h+11)%12+1;
   int glyphs[] = {h/10,h%10,10,m/10,m%10};
-  int first = (!style24 && h < 10) ? 1 : 0;
+  int first = h < 10;
+  label(now->tm_hour < 12 ? "AM" : "PM", first ? 141 : 152, top+28, false, LABEL);
   for (int bg = 1; bg >= 0; --bg) {
     int x = first ? 50 : 37;
     for (int i = first; i < 5; ++i) {
